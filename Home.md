@@ -2,7 +2,7 @@ Welcome to the mzStudio wiki!
 
 mzStudio is a proteomics data analysis, visualization, and notebook application that is written in Python.
 
-![mzStudio](http://blaispathways.dfci.harvard.edu/graph/tutorial_data/)
+![mzStudio](http://blaispathways.dfci.harvard.edu/graph/tutorial_data/101.png)
 
 It leverages the multiplierz project for access to raw mass spectrometry data files, and uses the wxPython AUI (advanced user interface) module for visualization of data and search results. 
 
