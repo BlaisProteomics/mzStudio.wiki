@@ -1,0 +1,1 @@
+Coming soon! Detailed installation guide for mzStudio.  For now, please refer to the tutorial document in the repository!
