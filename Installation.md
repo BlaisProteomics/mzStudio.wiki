@@ -65,7 +65,9 @@ On windows 7, press the start button, and type “cmd” in the search bar.
 Click Clone or download, and Download ZIP.
 
 Extract the zip files.
- 		    
+
+![Install_Img14](http://blaispathways.dfci.harvard.edu/graph/tutorial_data/25.png)
+
 Open a command prompt (as described above), and run mzStudio!
  
 When you launch the program, it checks to see if the interfaces to the mass spectrometry data files have been configured.  If not, (for example, the first time you launch the program), you will see the message:
