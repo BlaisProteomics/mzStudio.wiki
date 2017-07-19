@@ -5,9 +5,13 @@ Coming soon! Detailed installation guide for mzStudio.  For now, please refer to
 
 Installation - overview:
 1- Install Python 2.7 64-bit from https://www.python.org/ftp/python/2.7.13/python-2.7.13.amd64.msi
+
 2- Install .NET from http://www.microsoft.com/en-us/download/details.aspx?id=17718
+
 3- Install wxPython3.0-win64-py27 (64 bit Python 2.7) from https://wxpython.org/download.php#msw
+
 4- Install multiplierz via pip: from command line, run "c:\python27\scripts\pip install multiplierz -- upgrade".  
+
 5- Download mzStudio (zip) from https://github.com/BlaisProteomics/mzStudio, extract zipped files and run!  The first time you run the program, it will ask if you’d like to configure the interfaces to vendor raw data files.  Click Yes.  Then type ‘Y’ in the console when prompted to install MSFileReader.  After this, mzStudio will launch!  
 
 Questions?  Problems?  Email Scott_Ficarro@dfci.harvard.edu or WilliamM_Alexander@dfci.harvard.edu
