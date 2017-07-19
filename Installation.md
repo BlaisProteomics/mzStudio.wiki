@@ -2,7 +2,7 @@ Installation guide
 -----------------------------------------------------------------------------------------------------------
 Note: tutorial document in the repository has additional screen captures you may find helpful.
 
-Installation - overview:## 
+Installation - overview:
 -----------------------------------------------------------------------------------------------------------
 1- Install Python 2.7 64-bit from https://www.python.org/ftp/python/2.7.13/python-2.7.13.amd64.msi
 
@@ -16,7 +16,7 @@ Installation - overview:##
 
 Questions?  Problems?  Email Scott_Ficarro@dfci.harvard.edu or WilliamM_Alexander@dfci.harvard.edu
 
-Detailed Installation Guide:## 
+Detailed Installation Guide:
 ----------------------------------------------------------------------------------------------------------------------
 1- Install Python 2.7 64-bit from https://www.python.org/ftp/python/2.7.13/python-2.7.13.amd64.msi
 
