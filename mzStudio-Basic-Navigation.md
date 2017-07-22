@@ -16,14 +16,14 @@ Basic Navigation
 
 Helpful tip: When typing key commands, make sure the spectrum window has focus.  If focus is lost, just left click the mass spectrum – commands will now be sent to the spectrum window!
 
-#Mass spectrum navigation#
+# Mass spectrum navigation
 * +/- go to next or previous scan.
 * < and > go to the next or previous MS1 scan for files with MS1 data.
 * Left click and drag in mass spectrum zooms in on mass range.
 * Right click in mass spectrum window zooms out.
 * Left click in XIC window displays the spectrum for the selected retention time.
 
-#XIC Navigation#
+# XIC Navigation
 * Left click & drag in XIC panel zooms in the selected time range.
 * Right click in XIC panel zooms out to the entire time range.
 * Right click & drag in XIC performs a Guassian fit of the data and calculates peak area.
