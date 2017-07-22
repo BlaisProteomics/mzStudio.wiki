@@ -1,4 +1,4 @@
-Welcome to the mzStudio wiki!
+# Welcome to the mzStudio wiki!
 
 mzStudio is a proteomics data analysis, visualization, and notebook application that is written in Python.
 
