@@ -8,7 +8,7 @@ To open a Thermo raw file, an AB-Sciex wiff or t2d file, or an mgf file, select 
  
 To open an Agilent file, select the “Open D data file (New Tab)” menu item.  This opens a directory dialog.  Browse inside the data file folder – here you should see an “AcqData” folder (don’t open this though) - hit the “Select Folder” button.
  
-After opening a file, a TIC is displayed, along with the first spectrum.  This is the tutorial file 2011-07-29-eno-100fmol-1.raw.
+After opening a file, a TIC is displayed, along with the first spectrum.  This is the [tutorial file](https://sourceforge.net/projects/mzstudio-tutorial-package/files/latest/download?source=navbar) 2011-07-29-eno-100fmol-1.raw.
 
 ![navigation_1](http://blaispathways.dfci.harvard.edu/graph/tutorial_data/33.png)
 
