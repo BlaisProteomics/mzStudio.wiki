@@ -1,6 +1,6 @@
-Note:Please see the tutorial document in the repository, this has additional screen captures that may be helpful.
+Note: Please see the tutorial document in the repository, this has additional screen captures that may be helpful.
 
-Opening a file
+# Opening a file
 
 mzStudio currently supports direct access to raw mass spectrometry data files from Thermo, AB-Sciex, and Agilent, as well as multiplierz generated .mgf files.
 
