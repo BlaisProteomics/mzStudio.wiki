@@ -36,3 +36,6 @@ Helpful tip: When typing key commands, make sure the spectrum window has focus. 
 * Right click in XIC panel zooms out to the entire time range.
 * Right click & drag in XIC performs a Guassian fit of the data and calculates peak area.
 
+![navigation_2](http://blaispathways.dfci.harvard.edu/graph/tutorial_data/35.png)
+
+![navigation_3](http://blaispathways.dfci.harvard.edu/graph/tutorial_data/34.png)
