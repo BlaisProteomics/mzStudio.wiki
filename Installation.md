@@ -2,6 +2,8 @@ Installation guide
 -----------------------------------------------------------------------------------------------------------
 Note: tutorial document in the repository has additional screen captures you may find helpful.
 
+Update: 2017-07-23 Please note redesign of the wxPython website; wxPython 3.0.2.0 should now be downloaded directly from sourceforge.
+
 Installation - overview:
 -----------------------------------------------------------------------------------------------------------
 1- Install Python 2.7 64-bit from https://www.python.org/ftp/python/2.7.13/python-2.7.13.amd64.msi
