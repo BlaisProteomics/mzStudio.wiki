@@ -1,5 +1,11 @@
 # Welcome to the mzStudio wiki!
 
+# Update 2017-07-23 for installation
+
+wxPython redesigned their website, wxPython 3.0.2 should now be downloaded through sourceforge
+
+https://sourceforge.net/projects/wxpython/files/wxPython/3.0.2.0/wxPython3.0-win64-3.0.2.0-py27.exe/download
+
 mzStudio is a proteomics data analysis, visualization, and notebook application that is written in Python.
 
 ![mzStudio](http://blaispathways.dfci.harvard.edu/graph/tutorial_data/101.png)
