@@ -10,7 +10,7 @@ Installation - overview:
 
 2- Install .NET from http://www.microsoft.com/en-us/download/details.aspx?id=17718
 
-3- Install wxPython3.0-win64-py27 (64 bit Python 2.7) from https://sourceforge.net/projects/wxpython/files/wxPython/3.0.2.0/wxPython3.0-win64-3.0.2.0-py27.exe/download
+3- Install wxPython3.0.2.0, 64-bit, for Python 2.7 downloaded from sourceforge: https://sourceforge.net/projects/wxpython/files/wxPython/3.0.2.0/wxPython3.0-win64-3.0.2.0-py27.exe/download
 
 4- Install multiplierz via pip: from command line, run "c:\python27\scripts\pip install multiplierz -- upgrade".  
 
