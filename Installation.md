@@ -2,7 +2,7 @@ Installation guide
 -----------------------------------------------------------------------------------------------------------
 Note: tutorial document in the repository has additional screen captures you may find helpful.
 
-Update: 2017-07-23 Please note redesign of the wxPython website; wxPython 3.0.2.0 should now be downloaded directly from sourceforge.
+Update: 2017-07-23 Please note redesign of the wxPython website; wxPython 3.0.2.0 should now be downloaded directly from [sourceforge](https://sourceforge.net/projects/wxpython/files/wxPython/3.0.2.0/wxPython3.0-win64-3.0.2.0-py27.exe/download).
 
 Installation - overview:
 -----------------------------------------------------------------------------------------------------------
