@@ -13,7 +13,7 @@ While the wiki is under construction, please refer to the mzStudio tutorial docu
 
 ### Notice regarding installation (2017-07-23)
 
-Please note the wxPython website was redseigned, and wxPython 3.0.2.0 is no longer downloadable from the main page.  Instead, it should be downloaded directly from sourceforge.
+Please note the wxPython website was redesigned, and wxPython 3.0.2.0 is no longer downloadable from the main page.  Instead, it should be downloaded directly from sourceforge.
 
 https://sourceforge.net/projects/wxpython/files/wxPython/3.0.2.0/wxPython3.0-win64-3.0.2.0-py27.exe/download
 
