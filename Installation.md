@@ -77,7 +77,7 @@ After enabling .wiff (ABSciex), .t2d (ABSciex), and .d (Agilent) file access, it
 
 ![Install_Img11](http://blaispathways.dfci.harvard.edu/graph/tutorial_data/28.png)
 
-Follow directions to install MSFilereader.
+Follow directions to install MSFilereader.  There are several modules to install, 32- and 64- bit, make sure you follow to completion!
  
 Once vendor library access is configured, mzStudio will open!
  
