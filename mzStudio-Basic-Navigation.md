@@ -34,7 +34,7 @@ Helpful tip: When typing key commands, make sure the spectrum window has focus. 
 ## XIC Navigation
 * Left click & drag in XIC panel zooms in the selected time range.
 * Right click in XIC panel zooms out to the entire time range.
-* Right click & drag in XIC performs a Guassian fit of the data and calculates peak area.
+* Right click & drag in XIC will integrate the selected peak.  There are two algorithms that are used: SUM and GUASSIAN.  The algorithm is set in the settings page.  SUM simply calculates the areas of (time2-time1) * [(intensity1+ intensity2)/2].  Guassian performs a Guassian fit to the selected peak and returns the area of the Guassian.  Note, to perform the Guassian fit requires installation of Scipy and numpy+mkl (please see tutorial for installation). 
 
 ![navigation_2](http://blaispathways.dfci.harvard.edu/graph/tutorial_data/35.png)
 
