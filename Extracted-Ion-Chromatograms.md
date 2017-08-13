@@ -1,5 +1,4 @@
 # Extracted Ion Chromatograms
-
 -----------------------------------------------------
 
 To perform extracted ion chromatograms, click the XIC menu and select XIC, or select the XIC icon in the toolbar.
@@ -40,4 +39,4 @@ The new XIC is displayed.
 
 * Note the tabs that are displayed to the left of the XIC.  Left click on the solid upper tab will delete the entire set of XICs.  Additional sets of tabs are displayed for each XIC displayed in the window.  Left click on the solid tab will make the trace “Active” – the apex intensity for this trace will appear to the left of the window, and the extracted mass range will appear above the window (in this example, two traces are displayed; XIC 610.995-611.102 is displayed in red; its max intensity is 4.7E7 counts).   In addition, if peak integrations are perform, they will be performed on the active window.  The +/- tabs are used to view/hide individual traces.  The active trace cannot be hidden.  The ‘>’ is used to send the individual trace to its own individual window.
 
-*Another useful feature in the ‘XIC’ menu is ‘Propagate XICs’.  This will display the same set of XICs for each data file that is currently open.
+* Another useful feature in the ‘XIC’ menu is ‘Propagate XICs’.  This will display the same set of XICs for each data file that is currently open.
