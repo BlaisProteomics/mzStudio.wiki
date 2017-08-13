@@ -1,5 +1,4 @@
 # Extracted Ion Chromatograms
------------------------------------------------------
 
 To perform extracted ion chromatograms, click the XIC menu and select XIC, or select the XIC icon in the toolbar.
 
