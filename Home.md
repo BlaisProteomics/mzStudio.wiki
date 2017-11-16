@@ -10,6 +10,9 @@ It leverages the [multiplierz project](https://github.com/BlaisProteomics/multip
 While the wiki is under construction, please refer to the mzStudio tutorial document (pdf file) in the repository, which has a detailed installation guide and overview of features.
 
 --------------------------------------------------------------------------
+### Notice regarding Thermo raw file access (2017-11-16)
+
+We recently upgraded multiplierz to use a new version of the MSFileReader (4.0).  To take advantage of this, please install the latest version of multiplierz with pip!
 
 ### Notice regarding installation (2017-07-23)
 
