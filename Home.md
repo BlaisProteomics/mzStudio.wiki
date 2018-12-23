@@ -17,9 +17,4 @@ We just pushed version 1.2 which includes many new changes/bug fixes.  We will s
 
 We recently upgraded multiplierz to use a new version of the MSFileReader (4.0).  To take advantage of this, please install the latest version of multiplierz with pip!
 
-### Notice regarding installation (2017-07-23)
-
-Please note the wxPython website was redesigned, and wxPython 3.0.2.0 is no longer downloadable from the main page.  Instead, it should be downloaded directly from sourceforge.
-
-https://sourceforge.net/projects/wxpython/files/wxPython/3.0.2.0/wxPython3.0-win64-3.0.2.0-py27.exe/download
 
